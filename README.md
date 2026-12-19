@@ -121,6 +121,8 @@ Spring Boot API 的部署、Prometheus 抓取、SLO 告警规则及 Grafana 查�
 
 如何利用现有 Prometheus 和 Grafana 监控 Kubernetes 节点、工作负载、告警、日志及事件，请参阅 [Kubernetes 可观测性指南](kubernetes-observability/README.md)。
 
+如何登录 Grafana 并查看节点 load average 和 CPU 使用率，请参阅 [Kubernetes 集群负载监控指南](kubernetes-cluster-load/README.md)。
+
 ## 卸载
 
 ```bash
