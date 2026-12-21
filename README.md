@@ -117,6 +117,10 @@ kubectl get secret grafana -n prometheus -o jsonpath='{.data.admin-password}' | 
 
 Spring Boot API 的部署、Prometheus 抓取、SLO 告警规则及 Grafana 查询方法，请参阅 [Spring Boot 可观测性指南](spring-observability/README.md)。
 
+## Prometheus 自动发现指标
+
+如何检查 `kubernetes-service-endpoints` 的发现规则、查看 Targets 并查询已采集的指标，请参阅 [Prometheus 自动发现和查询指南](architect/prometheus-service-discovery.md)。
+
 ## Kubernetes 集群可观测性
 
 如何利用现有 Prometheus 和 Grafana 监控 Kubernetes 节点、工作负载、告警、日志及事件，请参阅 [Kubernetes 可观测性指南](kubernetes-observability/README.md)。
