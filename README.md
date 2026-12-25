@@ -5,6 +5,7 @@
 ## 目录
 
 - [provision：部署 Prometheus 和 Grafana](provision/README.md)
+- [grafana-upgrade：升级 Grafana](grafana-upgrade/README.md)
 - [Spring Boot 应用指标与 SLO](spring-observability/README.md)
 - [Kubernetes 集群可观测性](kubernetes-observability/README.md)
 - [Kubernetes 集群负载](kubernetes-cluster-load/README.md)

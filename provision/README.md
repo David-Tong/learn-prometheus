@@ -43,6 +43,8 @@ helm install grafana grafana/grafana --namespace prometheus --set persistence.en
 
 安装成功时，Helm 输出中的状态应为 `STATUS: deployed`。如果没有指定 Chart 版本，Helm 会从仓库中选择一个可用版本。示例选择了 `10.5.15`，并提示该 Chart 已弃用。弃用警告不代表安装失败；但新部署或生产环境应先确认并选择仍受支持的 Grafana Chart。
 
+升级已安装的 Grafana Release 前，请参阅 [Grafana Helm 升级指南](../grafana-upgrade/README.md)，确认目标 Chart 版本并备份配置和持久化数据。
+
 ## 检查安装状态
 
 先确认两个 Helm Release 都已安装：
