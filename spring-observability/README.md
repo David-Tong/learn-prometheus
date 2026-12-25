@@ -12,7 +12,7 @@
 - `spring-boot-api` Deployment，运行示例镜像，并配置启动、就绪和存活探针及资源请求/限制。
 - `spring-boot-api` ClusterIP Service，为 Pod 提供集群内稳定地址。Service 上的 `prometheus.io/*` 注解告诉当前 Prometheus Chart 抓取 `8080` 端口的 `/actuator/prometheus`。
 
-这个文件不会修改 Prometheus 或 Grafana 的配置。删除 API 示例时，可用 `kubectl delete -f spring-observability/spring-boot-observability.yaml` 删除清单中的资源。
+这个文件不会修改 Prometheus 或 Grafana 的配置。删除 API 示例时，可用 `kubectl delete -f spring-observability/spring-boot-observability.yaml` 删除清单中的资源，包括整个 `observability-demo` namespace。
 
 ### `prometheus-slo-rules-values.yaml`
 

@@ -1,6 +1,6 @@
 # 使用 Grafana 监控 Kubernetes 集群负载
 
-本指南使用已有的 Prometheus、node-exporter 和 Grafana，按节点查看负载及其变化趋势。尚未部署时，请先参阅[部署指南](../README.md)。
+本指南使用已有的 Prometheus、node-exporter 和 Grafana，按节点查看负载及其变化趋势。尚未部署时，请先参阅[部署指南](../provision/README.md)。
 
 ## 1. 登录 Grafana
 
@@ -25,7 +25,7 @@ http://master:30759/login
 kubectl get secret grafana -n prometheus -o jsonpath='{.data.admin-user}' | base64 --decode; echo
 ```
 
-以上 Secret 名称和 namespace 对应[部署指南](../README.md)中的安装方式。如果安装配置使用其他 Secret，请按实际配置调整；登录密码后来被修改时，应使用修改后的密码。请勿分享命令输出。
+以上 Secret 名称和 namespace 对应[部署指南](../provision/README.md)中的安装方式。如果安装配置使用其他 Secret，请按实际配置调整；登录密码后来被修改时，应使用修改后的密码。请勿分享命令输出。
 
 ## 2. 确认指标可用
 

@@ -39,7 +39,7 @@ kubectl get pods,services -n prometheus
 
 ## 2. 打开 Prometheus 和 Grafana
 
-如果尚未创建 NodePort，先按仓库根目录 README 中的“访问 Prometheus 和 Grafana”步骤创建。查询端口和节点 IP：
+如果尚未创建 NodePort，先按[部署指南](../provision/README.md)中的“访问 Prometheus 和 Grafana”步骤创建。查询端口和节点 IP：
 
 ```bash
 kubectl get service prometheus-server-ext grafana-ext -n prometheus
